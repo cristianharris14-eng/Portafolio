@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cristian Portafolio</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Plus Jakarta Sans / Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold font-monospace" href="#">&lt;DevPortfolio/&gt;</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-3">
+          <li class="nav-item"><a class="nav-link text-light-50" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link text-light-50" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link text-light-50" href="#contacto">Contacto</a></li>
+          <li class="nav-item">
+            <a class="btn btn-outline-info rounded-pill px-4" href="#contacto">Contrátame</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section text-center d-flex align-items-center justify-content-center">
+    <div class="container">
+      <!-- Badge Disponible -->
+      <div class="d-inline-flex align-items-center gap-2 status-badge mb-4">
+        <span class="status-dot"></span>
+        <span class="small fw-medium">Disponible para proyectos</span>
+      </div>
+
+      <!-- Título Principal -->
+      <h1 class="display-2 text-white mb-2">
+        Hola, soy <span class="gradient-text">Cristian Rodríguez</span>
+      </h1>
+      
+      <!-- Subtítulo con efecto Typewriter -->
+      <h2 class="h4 text-secondary mb-4 opacity-90 fw-medium">
+        <span id="dynamic-role" class="typewriter-text text-light">Full Stack Developer</span><span class="typewriter-cursor">|</span>
+      </h2>
+
+      <p class="lead text-secondary mx-auto mb-5 hero-description">
+Ingeniero en Sistemas enfocado en desarrollo Java Full Stack y ecosistema Salesforce. Con experiencia en la creación de software web escalable (Java, Apex, Spring Boot, JS, HTML/CSS), diseño de APIs REST, bases de datos relacionales y optimización de sistemas.
+      <!-- Botones de Acción -->
+      <div class="d-flex justify-content-center gap-3 mb-5">
+        <a href="#proyectos" class="btn btn-gradient px-4 py-2-5 fw-semibold">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-dark-custom px-4 py-2-5 fw-semibold">Contactar</a>
+      </div>
+
+      <!-- Métricas / Estadísticas -->
+      <div class="row justify-content-center g-4 mt-4 pt-4 border-top border-secondary border-opacity-10 col-lg-9 mx-auto">
+        <div class="col-4">
+          <h3 class="display-6 fw-bold text-white mb-0">2+</h3>
+          <p class="text-secondary small mb-0">Años de experiencia</p>
+        </div>
+        <div class="col-4 border-start border-end border-secondary border-opacity-25">
+          <h3 class="display-6 fw-bold text-white mb-0">5+</h3>
+          <p class="text-secondary small mb-0">Proyectos completados</p>
+        </div>
+        <div class="col-4">
+          <h3 class="display-6 fw-bold text-white mb-0">100%</h3>
+          <p class="text-secondary small mb-0">Compromiso y calidad</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTOS -->
+  <section id="proyectos" class="container py-5">
+    <!-- Header de Proyectos -->
+    <div class="text-center mb-5">
+      <span class="section-pill mb-3">TRABAJO</span>
+      <h2 class="display-5 fw-bold text-white">Proyectos destacados</h2>
+      <p class="text-secondary mx-auto col-lg-7">
+Sistemas web y plataformas digitales enfocados en optimizar procesos de negocio, abarcando desarrollo Java Full-Stack, integraciones con Salesforce y consumo de APIs REST.      </p>
+    </div>
+
+    <!-- Proyecto 1 -->
+    <div class="custom-card mb-5 p-4">
+      <div class="position-relative overflow-hidden rounded-3 mb-4 card-img-wrapper">
+        <img src="Imagenes portafolio/Proyecto-integrador.png" class="img-fluid w-100" alt="La tiendita de la Yeya">
+        <div class="position-absolute top-0 end-0 m-3 d-flex gap-2">
+          <a href="https://github.com/AriVeraI/Los-JavaDavaDu" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-3 border-secondary text-white px-3"><i class="bi bi-github"></i> GitHub <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          <a href="" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-3 border-secondary text-white px-3">Live <i class="bi bi-box-arrow-up-right ms-1"></i></a>        </div>
+      </div>
+      <h3 class="fw-bold text-white mb-2">E-Commerce "La Tiendita de la Yeya" — En progreso</h3>
+      <p class="text-secondary mb-4">Plataforma web de e-commerce y catálogo digital para comercio local. Desarrollada con arquitectura Java Full Stack (Bootstrap, Spring Boot, JS, HTML/CSS), gestión de productos y secciones institucionales (Sobre Nosotros / About Us).</p>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="custom-badge">Java</span>
+        <span class="custom-badge">Spring Boot</span>
+        <span class="custom-badge">JavaScript (ES6+)</span>
+        <span class="custom-badge">HTML</span>
+        <span class="custom-badge">CSS</span>
+        <span class="custom-badge">Bootstrap 5</span>
+        <span class="custom-badge">Netlify</span>
+      </div>
+    </div>
+
+    <!-- Proyecto 2 -->
+
+    <div class="custom-card mb-5 p-4">
+      <div class="position-relative overflow-hidden rounded-3 mb-4 card-img-wrapper">
+        <img src="Imagenes portafolio/puntoadiona.png" class="img-fluid w-100" alt="Punto Adiona">
+        <div class="position-absolute top-0 end-0 m-3 d-flex gap-2">
+          <a href="https://github.com/D-a-v-i-d-Vargas/Hackaton-Punto-Adiona" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-3 border-secondary text-white px-3"><i class="bi bi-github"></i> GitHub <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          <a href="https://puntoadionabike.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-3 border-secondary text-white px-3">Live <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+
+           </div>
+      </div>
+      <h3 class="fw-bold text-white mb-2">Punto Adiona "Landing Page"</h3>
+      <p class="text-secondary mb-4">Punto Adiona es una plataforma web e-commerce responsive desarrollada colaborativamente durante el Hackatón de Deportes. El proyecto digitaliza y automatiza la experiencia de compra de accesorios y artículos deportivos/ciclismo, enfocándose en ofrecer una navegación fluida, diseño adaptable y gestión integral de productos.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="custom-badge">HTML</span>
+        <span class="custom-badge">CSS</span>
+        <span class="custom-badge">Booststrap 5</span>
+        <span class="custom-badge">JavaScript (ES6+)</span>
+        <span class="custom-badge">Netlify</span>
+      </div>
+    </div>
+
+    <
+    <!--Proyecto 3-->
+
+    <div class="custom-card mb-5 p-4">
+      <div class="position-relative overflow-hidden rounded-3 mb-4 card-img-wrapper">
+        <img src="Imagenes portafolio/ca.png" class="img-fluid w-100" alt="Caja Chica">
+        <div class="position-absolute top-0 end-0 m-3 d-flex gap-2">
+          <a href="https://github.com/cristianharris14-eng/Gestor-de-caja-chica" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-3 border-secondary text-white px-3"><i class="bi bi-github"></i> GitHub <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          <a href="https://cajachicalhm.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-3 border-secondary text-white px-3">Live <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+        </div>
+      </div>
+      <h3 class="fw-bold text-white mb-2">Gestor de Caja Chica Liceo Humanista Calcmecac</h3>
+      <p class="text-secondary mb-4"> Aplicación web responsiva diseñada para optimizar el control financiero y la administración de egresos operativos. Permite gestionar empresas, registrar desembolsos, realizar rendiciones de cuentas y generar reportes de cuadre en tiempo real.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="custom-badge">JavaScript (ES6+)</span>
+        <span class="custom-badge">HTML5</span>
+        <span class="custom-badge">CSS3</span>
+        <span class="custom-badge">Supabase</span>
+        <span class="custom-badge">Netlify</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN SOBRE MÍ -->
+  <section id="sobre-mi" class="container py-5">
+    <div class="text-center mb-5">
+      <span class="section-pill mb-3">SOBRE MÍ</span>
+      <h2 class="display-5 fw-bold text-white">Desarrollador Full Stack enfocado en productos de alto impacto</h2>
+      <p class="text-secondary">Transformo ideas complejas en soluciones digitales escalables, limpias y eficientes.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <!-- Bloque Avatar + Bio -->
+        <div class="d-flex flex-column flex-md-row align-items-center gap-4 mb-5 p-4 custom-card">
+          <div class="avatar-box p-3 rounded-4 bg-primary bg-opacity-10 border border-primary border-opacity-25 flex-shrink-0">
+            <span class="fs-1">👨‍💻</span>
+          </div>
+          <div>
+            <p class="text-secondary fs-6 mb-3">
+              Especializado en el desarrollo de aplicaciones web de extremo a extremo (End-to-End). Mi enfoque principal combina la solidez y seguridad del backend con Java y Spring Boot, junto con interfaces dinámicas e intuitivas en el frontend.            </p>
+            <p class="text-secondary fs-6 mb-3">
+              Me apasiona escribir código limpio (Clean Code), optimizar bases de datos relacionales y aplicar buenas prácticas de arquitectura que garanticen el rendimiento a largo plazo.            </p>
+              <p class="text-secondary fs-6 mb-3">
+                Fuera del código, me mantengo en constante aprendizaje exploreando nuevas tecnologías, mejorando mis habilidades en la nube y colaborando en proyectos desafiantes.            </p>
+            <div class="d-flex align-items-center gap-2 text-info-light small">
+              <i class="bi bi-geo-alt-fill text-danger"></i>
+              <span>Estado de México, México.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categorías de Skills -->
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="custom-card p-4 h-100">
+              <h6 class="text-info text-uppercase fw-bold mb-3">Backend</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Spring Boot</span>
+                <span class="skill-tag">REST API</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">SQL Server</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="custom-card p-4 h-100">
+              <h6 class="text-info text-uppercase fw-bold mb-3">Frontend</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Bootstrap 5</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="custom-card p-4 h-100">
+              <h6 class="text-info text-uppercase fw-bold mb-3">DevOps & Base de Datos</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Mongo DB</span>
+                <span class="skill-tag">Supabase</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="custom-card p-4 h-100">
+              <h6 class="text-info text-uppercase fw-bold mb-3">Herramientas</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-tag">GitHub</span>
+                <span class="skill-tag">Postman</span>
+                <span class="skill-tag">VS Code / IntelliJ</span>
+                <span class="skill-tag">Figma</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="custom-card p-4 h-100">
+              <h6 class="text-info text-uppercase fw-bold mb-3">Salesforce</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-tag">Cloud Administrator</span>
+                <span class="skill-tag">Apex</span>
+                <span class="skill-tag">Lightning Web Components (LWC)</span>
+                <span class="skill-tag">Aura Components</span>
+                <span class="skill-tag">Visualforce</span>
+                <span class="skill-tag">Triggers</span>
+                <span class="skill-tag">Cloud Support y Marketing</span>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CONTACTO -->
+  <section id="contacto" class="container py-5">
+    <div class="text-center mb-4">
+      <span class="section-pill mb-3">CONTACTO</span>
+      <h2 class="display-5 fw-bold text-white">Buscas sumar un desarrollador a tu equipo o tienes un proyecto en mente?</h2>
+      <p class="text-secondary">Estoy disponible para oportunidades laborales (Full-time / Remoto) y proyectos de software. Escríbeme y platicamos.</p>
+    </div>
+
+    <div class="custom-card p-4 p-md-5 col-lg-8 mx-auto">
+      <form id="contactForm">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label text-secondary small">Nombre</label>
+            <input type="text" class="form-control custom-input" placeholder="Tu nombre" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary small">Email</label>
+            <input type="email" class="form-control custom-input" placeholder="tu@email.com" required>
+          </div>
+          <div class="col-12">
+            <label class="form-label text-secondary small">Mensaje</label>
+            <textarea class="form-control custom-input" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+          </div>
+          <div class="col-12 mt-4">
+            <button type="submit" class="btn btn-gradient w-100 py-3 fw-bold">
+              <i class="bi bi-send-fill me-2"></i> Enviar mensaje
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <div class="mt-5 pt-4 border-top border-secondary border-opacity-25 text-center">
+        <p class="text-secondary small mb-3">O encuéntrame en</p>
+        <div class="d-flex justify-content-center gap-3 fs-4">
+          <a href="#" class="text-secondary text-white-hover"><i class="bi bi-github"></i></a>
+          <a href="#" class="text-secondary text-white-hover"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="text-secondary text-white-hover"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center text-secondary border-top border-secondary border-opacity-10 fs-7">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+      <span class="font-monospace">&lt;DevPortfolio/&gt;</span>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JS Personalizado -->
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+body {
+  background-color: #000000; /* Azul noche profundo de la maqueta Figma */
+  color: #f8fafc; /* Texto base blanco/gris muy claro */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  position: relative;
+  
+  /* Retícula/Cuadrícula sutil */
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Luz de neón brillante superior  */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.18) 0%, rgba(129, 140, 248, 0.08) 50%, transparent 70%);
+  filter: blur(70px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Luz inferior (Contacto Glow) */
+body::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+  filter: blur(80px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Corrección de color para las clases de Bootstrap */
+.text-secondary {
+  color: #94a3b8 !important; /* Aumenta el contraste de párrafos a gris claro */
+}
+
+.text-info-light {
+  color: #7dd3fc;
+}
+
+/* ==========================================
+   2. NAVBAR & NAVEGACIÓN
+   ========================================== */
+.custom-navbar {
+  background-color: rgba(11, 17, 32, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-link {
+  color: #cbd5e1 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+/* ==========================================
+   3. HERO & PILLS
+   ========================================== */
+.hero-section {
+  min-height: 90vh;
+  padding-top: 110px;
+}
+
+.hero-description {
+  max-width: 650px;
+}
+
+/* Status Badge "Disponible" */
+.status-badge {
+  background-color: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  padding: 6px 16px;
+  border-radius: 30px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #38bdf8;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+/* Pill de Encabezados de Sección */
+.section-pill {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #38bdf8;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Degradado de Nombre */
+.gradient-text {
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ==========================================
+   4. BOTONES
+   ========================================== */
+.btn-gradient {
+  background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
+  color: #0f172a;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+  color: #0f172a;
+  box-shadow: 0 4px 20px rgba(56, 189, 248, 0.4);
+}
+
+.btn-dark-custom {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-dark-custom:hover {
+  background-color: #334155;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   5. TARJETAS Y COMPONENTES
+   ========================================== */
+.custom-card {
+  background-color: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.custom-card:hover {
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+/* Badges y Tags */
+.custom-badge {
+  background-color: #1e293b;
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.skill-tag {
+  background-color: #1e293b;
+  color: #f8fafc;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   6. FORMULARIO E INPUTS
+   ========================================== */
+.custom-input {
+  background-color: #1e293b;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff !important;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.custom-input::placeholder {
+  color: #64748b;
+}
+
+.custom-input:focus {
+  background-color: #1e293b;
+  border-color: #38bdf8;
+  color: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+.card-img-wrapper img {
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.text-white-hover:hover {
+  color: #38bdf8 !important;
+}
+/* ==========================================
+   BADGE STATUS DESTELLANTE (GLOW & PULSE)
+   ========================================== */
+
+/* Animación para el fondo y borde del pill */
+@keyframes badgeGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.15), inset 0 0 8px rgba(56, 189, 248, 0.1);
+    border-color: rgba(56, 189, 248, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 22px rgba(56, 189, 248, 0.45), inset 0 0 14px rgba(56, 189, 248, 0.25);
+    border-color: rgba(56, 189, 248, 0.7);
+  }
+}
+
+/* Animación del punto emisor de luz */
+@keyframes dotPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 8px #38bdf8, 0 0 16px #38bdf8;
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.25);
+    box-shadow: 0 0 14px #38bdf8, 0 0 28px #38bdf8, 0 0 42px #38bdf8;
+    opacity: 1;
+  }
+}
+
+.status-badge {
+  position: relative;
+  background-color: rgba(56, 189, 248, 0.08);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  padding: 6px 18px;
+  border-radius: 30px;
+  
+  /* Se aplica la animación de resplandor continuo */
+  animation: badgeGlow 2.5s infinite ease-in-out;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #38bdf8;
+  border-radius: 50%;
+  display: inline-block;
+  
+  /* Se aplica la animación del destello central */
+  animation: dotPulse 2.5s infinite ease-in-out;
+}
+/* Aplicar la fuente globalmente */
+body {
+  background-color: #0b1120;
+  color: #f8fafc;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Modificación para hacer el título mucho más grueso y definido */
+.hero-section h1 {
+  font-weight: 600 !important; /* Peso Black/Ultra Bold */
+  letter-spacing: -0.03em;     /* Un ligero ajuste para que se vea compacto y moderno */
+}
+/* Estilos para el texto dinámico tipo Typewriter */
+.typewriter-text {
+  color: #94a3b8; /* Gris tenue sutil para crear contraste con el título principal */
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.typewriter-cursor {
+  color: #38bdf8; /* Azul cyan brillante acorde al tema */
+  font-weight: 300;
+  margin-left: 2px;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
