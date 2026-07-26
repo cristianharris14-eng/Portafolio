@@ -1,18 +1,18 @@
 body {
-  background-color: #000000; /* Azul noche profundo de la maqueta Figma */
-  color: #f8fafc; /* Texto base blanco/gris muy claro */
+  background-color: #000000; 
+  color: #f8fafc; 
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   overflow-x: hidden;
   position: relative;
   
-  /* Retícula/Cuadrícula sutil */
+  
   background-image: 
     linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
-/* Luz de neón brillante superior  */
+
 body::before {
   content: "";
   position: absolute;
@@ -27,7 +27,6 @@ body::before {
   pointer-events: none;
 }
 
-/* Luz inferior (Contacto Glow) */
 body::after {
   content: "";
   position: absolute;
@@ -69,9 +68,7 @@ body::after {
   color: #38bdf8 !important;
 }
 
-/* ==========================================
-   3. HERO & PILLS
-   ========================================== */
+
 .hero-section {
   min-height: 90vh;
   padding-top: 110px;
@@ -81,7 +78,6 @@ body::after {
   max-width: 650px;
 }
 
-/* Status Badge "Disponible" */
 .status-badge {
   background-color: rgba(56, 189, 248, 0.12);
   color: #38bdf8;
@@ -98,7 +94,6 @@ body::after {
   box-shadow: 0 0 10px #38bdf8;
 }
 
-/* Pill de Encabezados de Sección */
 .section-pill {
   display: inline-block;
   background-color: rgba(255, 255, 255, 0.05);
@@ -111,22 +106,99 @@ body::after {
   letter-spacing: 1px;
 }
 
-/* Degradado de Nombre */
 .gradient-text {
   background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-/* ==========================================
-   4. BOTONES
-   ========================================== */
-.btn-gradient {
-  background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
-  color: #0f172a;
-  border: none;
-  border-radius: 10px;
-  transition: all 0.3s ease;
+
+.btn-contact, .btn-contact, .btn-cv {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  border-radius: 12px;
+  text-decoration: none !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.btn-contact {
+  background: linear-gradient(135deg, #d36d07 0%, #3b82f6 100%);
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(211, 109, 7, 0.3), 0 0 25px rgba(59, 130, 246, 0.2);
+}
+
+.btn-contact::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 70%
+  );
+  transform: rotate(45deg) translateY(-100%);
+  animation: cyberShimmer 4s infinite ease-in-out;
+}
+
+.btn-contact:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 25px rgba(211, 109, 7, 0.6), 0 0 40px rgba(59, 130, 246, 0.5);
+  color: #ffffff !important;
+}
+
+.btn-proyect {
+  background: rgba(15, 23, 42, 0.8);
+  color: #f8fafc !important;
+  border: 1px solid rgba(211, 109, 7, 0.4);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.btn-proyect:hover {
+  background: linear-gradient(135deg, rgba(211, 109, 7, 0.2) 0%, rgba(59, 130, 246, 0.2) 100%);
+  border-color: #d36d07;
+  color: #38bdf8 !important;
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(211, 109, 7, 0.4);
+}
+
+.btn-cv {
+  background: rgba(15, 23, 42, 0.8);
+  color: #f8fafc !important;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.btn-cv:hover {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(56, 189, 248, 0.2) 100%);
+  border-color: #3b82f6;
+  color: #38bdf8 !important;
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+.btn-proyect:active, .btn-contact:active, .btn-cv:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+@keyframes cyberShimmer {
+  0% { transform: rotate(45deg) translateY(-120%); }
+  20%, 100% { transform: rotate(45deg) translateY(120%); }
 }
 
 .btn-gradient:hover {
@@ -150,9 +222,7 @@ body::after {
   transform: translateY(-2px);
 }
 
-/* ==========================================
-   5. TARJETAS Y COMPONENTES
-   ========================================== */
+
 .custom-card {
   background-color: #111827;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -165,7 +235,6 @@ body::after {
   border-color: rgba(56, 189, 248, 0.4);
 }
 
-/* Badges y Tags */
 .custom-badge {
   background-color: #1e293b;
   color: #38bdf8;
@@ -184,9 +253,6 @@ body::after {
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* ==========================================
-   6. FORMULARIO E INPUTS
-   ========================================== */
 .custom-input {
   background-color: #1e293b;
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -214,11 +280,7 @@ body::after {
 .text-white-hover:hover {
   color: #38bdf8 !important;
 }
-/* ==========================================
-   BADGE STATUS DESTELLANTE (GLOW & PULSE)
-   ========================================== */
 
-/* Animación para el fondo y borde del pill */
 @keyframes badgeGlow {
   0%, 100% {
     box-shadow: 0 0 10px rgba(56, 189, 248, 0.15), inset 0 0 8px rgba(56, 189, 248, 0.1);
@@ -230,7 +292,6 @@ body::after {
   }
 }
 
-/* Animación del punto emisor de luz */
 @keyframes dotPulse {
   0%, 100% {
     transform: scale(1);
@@ -252,7 +313,6 @@ body::after {
   padding: 6px 18px;
   border-radius: 30px;
   
-  /* Se aplica la animación de resplandor continuo */
   animation: badgeGlow 2.5s infinite ease-in-out;
 }
 
@@ -263,10 +323,8 @@ body::after {
   border-radius: 50%;
   display: inline-block;
   
-  /* Se aplica la animación del destello central */
   animation: dotPulse 2.5s infinite ease-in-out;
 }
-/* Aplicar la fuente globalmente */
 body {
   background-color: #0b1120;
   color: #f8fafc;
@@ -275,20 +333,18 @@ body {
   position: relative;
 }
 
-/* Modificación para hacer el título mucho más grueso y definido */
 .hero-section h1 {
-  font-weight: 600 !important; /* Peso Black/Ultra Bold */
-  letter-spacing: -0.03em;     /* Un ligero ajuste para que se vea compacto y moderno */
+  font-weight: 600 !important; 
+  letter-spacing: -0.03em;     
 }
-/* Estilos para el texto dinámico tipo Typewriter */
 .typewriter-text {
-  color: #94a3b8; /* Gris tenue sutil para crear contraste con el título principal */
+  color: #94a3b8; 
   font-weight: 500;
   letter-spacing: 0.02em;
 }
 
 .typewriter-cursor {
-  color: #38bdf8; /* Azul cyan brillante acorde al tema */
+  color: #38bdf8; 
   font-weight: 300;
   margin-left: 2px;
   animation: blink 0.8s infinite;
@@ -297,4 +353,317 @@ body {
 @keyframes blink {
   0%, 100% { opacity: 1; }
   50% { opacity: 0; }
+}
+.footer-logo {
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  cursor: default;
+}
+
+.footer-logo:hover {
+  color: #38bdf8 !important;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+}
+/* --- ANIMACIÓN DE AUTO EN EL FOOTER --- */
+
+.car-track {
+  position: absolute;
+  top: -14px; 
+  left: 0;
+  width: 100%;
+  height: 24px;
+  pointer-events: none; 
+  z-index: 2;
+}
+
+/* El auto y su animación */
+.car-icon {
+  position: absolute;
+  font-size: 1.2rem;
+  color: #38bdf8; /* Azul neón brillante */
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.8); /* Efecto de luces/glow */
+  animation: driveCar 14s linear infinite;
+}
+
+@keyframes driveCar {
+  0% {
+    left: -5%;
+    transform: scaleX(1); 
+  }
+  100% {
+    left: 105%;
+    transform: scaleX(1);
+  }
+}
+
+.car-track {
+  position: absolute;
+  top: -22px;
+  left: 0;
+  width: 100%;
+  height: 35px;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+/* Contenedor del auto y animación de recorrido */
+.car-wrapper {
+  position: absolute;
+  width: 110px;
+  height: 35px;
+  animation: driveSuperCar 7s linear infinite, suspensionBounce 0.4s ease-in-out infinite alternate;
+}
+
+.custom-car-svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.5));
+}
+
+/* Luces brillantes */
+.taillight-glow {
+  filter: drop-shadow(-3px 0 6px #ef4444);
+}
+
+.headlight-glow {
+  filter: drop-shadow(3px 0 6px #38bdf8);
+}
+
+/* EFECTO DE HUMO DEL ESCAPE */
+.exhaust-smoke {
+  position: absolute;
+  left: 5px;
+  bottom: 8px;
+  width: 6px;
+  height: 6px;
+  background: rgba(148, 163, 184, 0.6);
+  border-radius: 50%;
+  animation: smokeEffect 0.8s ease-out infinite;
+}
+
+.smoke-2 {
+  animation-delay: 0.3s;
+}
+
+/* Movimiento de izquierda a derecha */
+@keyframes driveSuperCar {
+  0% {
+    left: -120px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Pequeño rebote de suspensión de llantas */
+@keyframes suspensionBounce {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-1.5px);
+  }
+}
+
+/* Animación del humo */
+@keyframes smokeEffect {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(-18px, -6px) scale(2.5);
+    opacity: 0;
+  }
+}
+.const blogArticles -blog1 {
+  color: floralwhite;
+}
+.btn-reflexion, .btn-contact, .btn-cv {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  border-radius: 12px;
+  text-decoration: none !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.btn-reflexion {
+  background: linear-gradient(135deg, #d36d07 0%, #3b82f6 100%);
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(211, 109, 7, 0.3), 0 0 25px rgba(59, 130, 246, 0.2);
+}
+
+/* Efecto de rayo de luz deslumbrante */
+.btn-reflexion::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 70%
+  );
+  transform: rotate(45deg) translateY(-100%);
+  animation: cyberShimmer 4s infinite ease-in-out;
+}
+
+.btn-reflexion:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 25px rgba(211, 109, 7, 0.6), 0 0 40px rgba(59, 130, 246, 0.5);
+  color: #ffffff !important;
+}
+.btn-tecnico, .btn-contact, .btn-cv {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  border-radius: 12px;
+  text-decoration: none !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.btn-tecnico {
+  background: linear-gradient(135deg, #d36d07 0%, #3b82f6 100%);
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(211, 109, 7, 0.3), 0 0 25px rgba(59, 130, 246, 0.2);
+}
+
+/* Efecto de rayo de luz deslumbrante */
+.btn-tecnico::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 70%
+  );
+  transform: rotate(45deg) translateY(-100%);
+  animation: cyberShimmer 4s infinite ease-in-out;
+}
+
+.btn-tecnico:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 25px rgba(211, 109, 7, 0.6), 0 0 40px rgba(59, 130, 246, 0.5);
+  color: #ffffff !important;
+}
+.btn-experiencia, .btn-contact, .btn-cv {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  border-radius: 12px;
+  text-decoration: none !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.btn-experiencia {
+  background: linear-gradient(135deg, #d36d07 0%, #3b82f6 100%);
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(211, 109, 7, 0.3), 0 0 25px rgba(59, 130, 246, 0.2);
+}
+
+/* Efecto de rayo de luz deslumbrante */
+.btn-experiencia::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 70%
+  );
+  transform: rotate(45deg) translateY(-100%);
+  animation: cyberShimmer 4s infinite ease-in-out;
+}
+
+.btn-experiencia:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 25px rgba(211, 109, 7, 0.6), 0 0 40px rgba(59, 130, 246, 0.5);
+  color: #ffffff !important;
+}
+.btn-enviar, .btn-contact, .btn-cv {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  border-radius: 12px;
+  text-decoration: none !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.btn-enviar {
+  background: linear-gradient(135deg, #d36d07 0%, #3b82f6 100%);
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(211, 109, 7, 0.3), 0 0 25px rgba(59, 130, 246, 0.2);
+}
+
+/* Efecto de rayo de luz deslumbrante */
+.btn-enviar::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 70%
+  );
+  transform: rotate(45deg) translateY(-100%);
+  animation: cyberShimmer 4s infinite ease-in-out;
+}
+
+.btn-enviar:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 25px rgba(211, 109, 7, 0.6), 0 0 40px rgba(59, 130, 246, 0.5);
+  color: #ffffff !important;
 }
